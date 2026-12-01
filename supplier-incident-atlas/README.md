@@ -235,3 +235,9 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - ARARA：直接・共同公表15→17主体（IIJ、カカクコム）。間接14維持。PLAID：ベネッセ・モアクトを追加、広島県のモアクト経由で間接7→8主体。754/570/487/409社を維持。CUENOTE：ライフカードの339,610契約の漏えい可能性を登録、42社・49システムは維持。
 - ビックカメラ11/27自社システム公表はアララ事故等と別と明記。グループ内共通基盤の外部サプライヤー該当性は未確認で今回未計上。ライフネット生命のPDFは取得できず保留。スカラ11/13公式4社を再確認。全期間・海外・既存事故の調査は部分的で網羅未確認。
 - 正式41／監視7、証拠291行、影響指標130行。新規正式1、監視1、既存5事故の証拠更新、訂正0、推計変更0。新規収録の提供元2資料、被害・利用側12資料（越前市の調査中を含む）。独立法人単位の新規影響なし0（西東京市の別サービス、ベネッセの一部サービスは対象外）。
+
+## 2026-12-01 日次レビュー
+
+- 正式5事故追加：IIJ-ISP-MAILSAAS（最大13事業者・最大309,342件、実取得調査中）、WHI-CYDAS-CTM（10社・2,222ファイル、約12万人は全従業員母集団）、EMZ-MAILSHONIN（実名4法人・大学、11/18第3報で旧暫定値を訂正）、BAZAARVOICE-REVIEWS（dm・Noel Leemingの2小売事業者）、DELIGHTFUL-MERUHAI（6利用主体、漏えい確認・可能性混在）。監視追加ACRU-FRAUD-SERVICE（FDAのみ確認）。一次資料：https://www.iij.ad.jp/news/pressrelease/2026/1130.html ／ https://www.whi-holdings.co.jp/ja/news/news-20261201.html ／ https://mshonin.com/report_20261118/ ／ https://newsroom.dm.de/pressreleases/cyberangriff-auf-grossen-internationalen-dienstleister-dm-informiert-kundinnen-und-kunden-3484428 ／ https://help.noelleeming.co.nz/Help/s/article/security-breach ／ https://www.meruhaikun.com/blog/?page_id=3227 ／ https://www.fujidream.co.jp/special_notice/20261130/。
+- 既存5事故更新：STUDIO 18→19、OPENLOGI 23→25（note・ビームス）、FIREWORKS-NOTION 36→37（b-ex）、ARARA 17→18（ロココ、ヒューマン2法人は経路未確認のため下限未加算）、PLAID（ビームス56,187会員IDの可能性、公式分類値不変）。一次資料：https://note.jp/n/n41f0c251cf1e ／ https://www.beams.co.jp/company/information/detail/277 ／ https://www.beams.co.jp/company/information/detail/282 ／ https://www.b-exgroup.com/news/notice/post-7.html ／ https://www.rococo.co.jp/news/20261113/ ／ https://www.athuman.com/news/2026/29133/。間接下限・既存推計変更なし。独立法人全体の新規影響なし確認0。
+- 新規収録提供元資料：IIJ1、WHI第1・2報、メール商人第1〜3報、ディライトフル調査結果の7文書（うち台帳に直接リンクした4最新資料とメール商人第2報）。被害側の新規資料20 URL（noteは2事故、ヒューマン共同公表は2法人、同一URLは1件）。全期間・既存事故の照合は部分的。スカラ11/13公式4社を再確認、東武鉄道一次資料は未取得。正式46／監視8、証拠316行、規模指標142行。39/9/11列、ID一意性、参照整合性、CSV再パース、HTMLフォールバック一致を確認。JS：構文確認済み。公開サイト実ブラウザ表示未確認。
