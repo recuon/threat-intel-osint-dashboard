@@ -271,3 +271,12 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - IID-MARBLE-ASP：2社のECサイト改ざん、流出可能性。 https://japanir.jp/wp-content/uploads/2026/12/6038-20261203-01.pdf。CSC-GITHUBは独立複数法人の個別該当性・数が未確認のため監視。 https://www.cscloud.co.jp/news/info/20261112-2/ ／ https://www.cscloud.co.jp/news/info/20261204/。
 - PLAID：三豊市（ルクミー・小学館アカデミー経由）で間接下限9→10。タイミー更新最大227,129名、三井住友海上60,004件、マツダ最大114,446件、インテージ204,616人。公式754/570/487/409社維持。 https://corp.timee.co.jp/news/detail-7442/ ／ https://www.ms-ins.com/news/fy2026/pdf/1204_1.pdf ／ https://newsroom.mazda.com/ja/publicity/release/2026/202612/261204a.pdf ／ https://www.intageholdings.co.jp/2026/11/261120.html ／ https://www.city.mitoyo.lg.jp/kakuka/kenkofukushi/yochien/3/15537.html。ACRU-FRAUD-SERVICE：赤ちゃん本舗追加で直接1→2法人、間接1維持。 https://www.akachan.jp/news/article/261203/。
 - 正式54／監視11、証拠399行、規模指標181行。新規正式3、監視1、既存2事故更新、既存推計変更0、タイミーの続報による旧値訂正1（旧値は今回の一次公表から確認、台帳未収録）。全期間・海外・既掲載全件の網羅照合は未完了。スカラ11/13第二報再確認、東武鉄道一次資料未取得。公開ページ実表示未確認。
+
+## 2026-12-06 日次レビュー
+
+- ミズノの公表確認下限を4→8自治体に更新。プレイドの2社の公表を追加、ベアーズを監視追加。正式54事故・監視12事故。
+- MIZUNO-BIZMANAGER：古河市191件、岸和田市（可能性）、滋賀県1,433件、堺市22名を追加。80施設・約55,000件は維持し個別値を合算しない。 https://www.city.ibaraki-koga.lg.jp/soshiki/sports/1/23123.html ／ https://www.city.kishiwada.lg.jp/page/20261204-soutai.html ／ https://www.pref.shiga.lg.jp/se00/press-release/35410.html ／ https://www.city.sakai.lg.jp/kurashi/sports/oshirase/baraikeoshirase.html。
+- PLAID：三越伊勢丹12/4続報121,397件（2サイト重複除外済み）、Leaner Technologies 12/2最大50内部識別子。公式754/570/487/409社、間接10主体は維持。 https://www.imhds.co.jp/corporate/news-release/article301.html ／ https://leaner.jp/news/20261202。
+- BEARS-CORE：12/4提供元公表、12/1不正取得、12/2検知、12/3判明。183,886人（顧客97,572・従業員86,314）。中央区14件は漏えい可能性、複数組織未確認のため監視。 https://www.happy-bears.com/news/detail36041/ ／ https://d3ri4jk2y3zd2r.cloudfront.net/a0020/kosodate/kosodate/hitorioya/kashitsuke/homehelp1204.html。
+- アクルのヤマダデンキ（TSUKUMO）12/4公表は原PDF取得不能のため登録保留。厚労省のコクーンエイト再委託事故は他の独立発注者への波及未確認、クルーズは自社グループ事故で掲載保留。スカラ11/13第二報再確認、東武鉄道は一次資料未取得。国内外・全期間の検索は部分的で全既掲載事故の網羅再照合は未完了。
+- 正式54／監視12、証拠406行、規模指標188行。新規正式0、監視1、既存2事故更新、訂正0、推計変更0、間接下限変更0。提供元新規1資料、利用側7資料（自治体公式配信ページを含む）、影響なし新規0。39/9/11列、事故ID一意性、親ID参照、フォールバック一致を検証。公開サイト実表示未確認。
