@@ -418,3 +418,4 @@
 "CYBERRECORDS-FURUSATO","熊本市","direct_public_body","possible_exposure","1","自治体","2026-12-04","https://www.city.kumamoto.jp/kiji00374124/index.html","12/3調査中から12/4市固有約72,000人分の可能性に更新。旧証拠を保持。"
 "GOQ","粧美堂株式会社","direct_customer","confirmed_exfiltration","1","法人","2026-12-03","https://www.shobido-corp.co.jp/news/pdf/2026/PR_261203.pdf","全社15,009注文・15,424名。店舗別値を追加加算しない。"
 "PLAID","オーケー株式会社","direct_customer","confirmed_exfiltration","1","法人","2026-12-02","https://okcorporation.mom/news/entry-3361.html","22,696名確認。会員番号の一部は可能性。"
+"ARARA","対象契約企業総数","official_category","confirmed_exfiltration","369","社","2026-12-04","https://www.arara.com/dcms_media/other/arara_20261204.pdf","公式確定値。旧最大約380社を置換。実名・間接下限に加算しない。"

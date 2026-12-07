@@ -283,9 +283,10 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 
 ## 2026-12-07 日次レビュー
 
-- 新規正式3事故、サイバーレコードを正式移行、ファブリカを監視追加。粧美堂・オーケーの続報も反映。正式58事故・監視12事故。
+- アララが対象369社・8,203万アドレスで確定。新規正式3事故・正式移行1・監視追加1。正式58事故・監視12事故。
 - CREANSMAERD-POINTS：エムスリー61,650名、日本ガスグループ、ボートレース多摩川61,408名・64,913アカウント。法人・施設・グループを区別し、公表3主体。提供元の独立事故の可能性は継続確認。 https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf ／ https://www.nihongas.co.jp/news/2026/12/post-480.html ／ https://www.boatrace-tamagawa.com/modules/news/?news_id=008100 ／ https://www.boatrace-tamagawa.com/sp/index.php?news_id=008070&page=news-information。
 - APPLEWORLD-RIKISHA：最大3,542旅行会社、予約情報最大582,024件、取得未確認。リョービツアーズ・エヌオーイーの可能性公表。 https://appleworld.co.jp/news/cp6xtywu279 ／ https://www.ryobi-tours.jp/12151/ ／ https://www.noe-j.co.jp/news/%E5%BD%93%E7%A4%BE%E5%88%A9%E7%94%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%81%94%E4%BA%88%E7%B4%84/。
 - MANAABLE-TRAINING：公式43団体の可能性、奈良・埼玉県看護協会、埼玉県間接1自治体。 https://corp.manaable.com/news/2026/news20261202.html ／ https://www.nara-kango.or.jp/articles.php ／ https://www.pref.saitama.lg.jp/a0709/news/page/news2026120401.html。FABRICA-SYMPHONYは個別該当性未確定で監視。 https://www.fabrica-com.co.jp/news/news/5257/。
 - CYBERRECORDS-FURUSATO：熊本市約72,000人分の可能性公表で正式移行、公表下限1→2自治体。 https://www.city.kumamoto.jp/kiji00374124/index.html。GOQ：粧美堂の全社15,009注文・15,424名、下限4→5法人。 https://www.shobido-corp.co.jp/news/pdf/2026/PR_261203.pdf。PLAID：オーケー22,696名確認、公式4分類・間接10主体維持。 https://okcorporation.mom/news/entry-3361.html。
-- 正式58／監視12、証拠419行、規模指標198行。新規正式3、監視1、正式移行1、既存3事故更新（移行含む）、既存推計・集計訂正0、オーケー旧暫定値の続報1。提供元新規3資料、利用側9 URL（多摩川初報を別に参照）、影響なし新規0。スカラ11/13第二報の4社・552,179件維持。ヤマダデンキPDF取得不能、全既掲載事故・全候補の網羅照合は未完了。公開ページ実表示未確認。
+- ARARA：12/4公式調査結果で対象契約企業369社（旧最大約380社）、区分間重複除外82,035,384メールアドレスの持ち出し確定（旧81,329,467件から705,917増）。旧推計250〜380社を撤回。実名18・間接14主体は維持。 https://www.arara.com/dcms_media/other/arara_20261204.pdf。
+- 正式58／監視12、証拠420行、規模指標200行。新規正式3、監視1、正式移行1、既存4事故更新（移行含む）、既存推計撤回1、集計訂正1事故（ARARA）、オーケー旧暫定値の続報1。提供元新規4資料、利用側10 URL（多摩川初報を別に参照）、影響なし新規0。スカラ11/13第二報の4社・552,179件維持。ヤマダデンキPDF取得不能、全既掲載事故・全候補の網羅照合は未完了。公開ページ実表示未確認。
