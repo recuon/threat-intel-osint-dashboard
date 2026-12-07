@@ -280,3 +280,12 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - BEARS-CORE：12/4提供元公表、12/1不正取得、12/2検知、12/3判明。183,886人（顧客97,572・従業員86,314）。中央区14件は漏えい可能性、複数組織未確認のため監視。 https://www.happy-bears.com/news/detail36041/ ／ https://d3ri4jk2y3zd2r.cloudfront.net/a0020/kosodate/kosodate/hitorioya/kashitsuke/homehelp1204.html。
 - アクルのヤマダデンキ（TSUKUMO）12/4公表は原PDF取得不能のため登録保留。厚労省のコクーンエイト再委託事故は他の独立発注者への波及未確認、クルーズは自社グループ事故で掲載保留。スカラ11/13第二報再確認、東武鉄道は一次資料未取得。国内外・全期間の検索は部分的で全既掲載事故の網羅再照合は未完了。
 - 正式54／監視12、証拠406行、規模指標188行。新規正式0、監視1、既存2事故更新、訂正0、推計変更0、間接下限変更0。提供元新規1資料、利用側7資料（自治体公式配信ページを含む）、影響なし新規0。39/9/11列、事故ID一意性、親ID参照、フォールバック一致を検証。公開サイト実表示未確認。
+
+## 2026-12-07 日次レビュー
+
+- 新規正式3事故、サイバーレコードを正式移行、ファブリカを監視追加。粧美堂・オーケーの続報も反映。正式58事故・監視12事故。
+- CREANSMAERD-POINTS：エムスリー61,650名、日本ガスグループ、ボートレース多摩川61,408名・64,913アカウント。法人・施設・グループを区別し、公表3主体。提供元の独立事故の可能性は継続確認。 https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf ／ https://www.nihongas.co.jp/news/2026/12/post-480.html ／ https://www.boatrace-tamagawa.com/modules/news/?news_id=008100 ／ https://www.boatrace-tamagawa.com/sp/index.php?news_id=008070&page=news-information。
+- APPLEWORLD-RIKISHA：最大3,542旅行会社、予約情報最大582,024件、取得未確認。リョービツアーズ・エヌオーイーの可能性公表。 https://appleworld.co.jp/news/cp6xtywu279 ／ https://www.ryobi-tours.jp/12151/ ／ https://www.noe-j.co.jp/news/%E5%BD%93%E7%A4%BE%E5%88%A9%E7%94%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E3%81%94%E4%BA%88%E7%B4%84/。
+- MANAABLE-TRAINING：公式43団体の可能性、奈良・埼玉県看護協会、埼玉県間接1自治体。 https://corp.manaable.com/news/2026/news20261202.html ／ https://www.nara-kango.or.jp/articles.php ／ https://www.pref.saitama.lg.jp/a0709/news/page/news2026120401.html。FABRICA-SYMPHONYは個別該当性未確定で監視。 https://www.fabrica-com.co.jp/news/news/5257/。
+- CYBERRECORDS-FURUSATO：熊本市約72,000人分の可能性公表で正式移行、公表下限1→2自治体。 https://www.city.kumamoto.jp/kiji00374124/index.html。GOQ：粧美堂の全社15,009注文・15,424名、下限4→5法人。 https://www.shobido-corp.co.jp/news/pdf/2026/PR_261203.pdf。PLAID：オーケー22,696名確認、公式4分類・間接10主体維持。 https://okcorporation.mom/news/entry-3361.html。
+- 正式58／監視12、証拠419行、規模指標198行。新規正式3、監視1、正式移行1、既存3事故更新（移行含む）、既存推計・集計訂正0、オーケー旧暫定値の続報1。提供元新規3資料、利用側9 URL（多摩川初報を別に参照）、影響なし新規0。スカラ11/13第二報の4社・552,179件維持。ヤマダデンキPDF取得不能、全既掲載事故・全候補の網羅照合は未完了。公開ページ実表示未確認。
