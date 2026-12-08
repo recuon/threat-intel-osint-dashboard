@@ -199,3 +199,8 @@
 "PLAID","オーケー株式会社","affected_people","22696","persons","confirmed_exfiltration","company_subset","plaid-ok","2026-12-02","https://okcorporation.mom/news/entry-3361.html","テスト・重複除外後の対象人数。旧暫定23,332件を加算しない。"
 "ARARA","メールアドレスのみ","email_addresses","34990987","addresses","confirmed_exfiltration","official_category","arara-unique-emails","2026-12-04","https://www.arara.com/dcms_media/other/arara_20261204.pdf","全体82,035,384件の内訳。全体と加算しない。"
 "ARARA","メールアドレス＋属性情報等","email_addresses","47044397","addresses","confirmed_exfiltration","official_category","arara-unique-emails","2026-12-04","https://www.arara.com/dcms_media/other/arara_20261204.pdf","全体82,035,384件の内訳。全体と加算しない。"
+"SCALA-IENTRY","株式会社ジャックス","affected_records","48521","records","confirmed_exfiltration","company_subset","scala-ientry-jaccs","2026-12-07","https://www.jaccs.co.jp/information/emerge/page_01228.html","持ち出し確認の最大件数。内訳調査中。"
+"SCALA-IENTRY","株式会社シグマ","affected_records","79798","records","possible_exposure","company_subset","scala-ientry-sigma","2026-12-06","https://www.sigma-global.com/jp/news/2026/12/06/012483/","メールアドレスによる重複除外。可能性。"
+"MIZUNO-BIZMANAGER","沼田市","affected_records","22","records","confirmed_exfiltration","company_subset","mizuno-total","2026-12-03","https://www.city.numata.gunma.jp/shisetsu/1018503/1018504.html","全体約55,000件に加算しない。"
+"CREANSMAERD-POINTS","日本ガスグループ","affected_accounts","3887","accounts","confirmed_exfiltration","company_subset","creans-gas","2026-12-04","https://www.nihongas.co.jp/news/2026/12/post-480.html","3,878名と同じ範囲。合算しない。"
+"CREANSMAERD-POINTS","日本ガスグループ","affected_people","3878","persons","confirmed_exfiltration","company_subset","creans-gas","2026-12-04","https://www.nihongas.co.jp/news/2026/12/post-480.html","メールアドレス重複除外。"

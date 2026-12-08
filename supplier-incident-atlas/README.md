@@ -290,3 +290,12 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - CYBERRECORDS-FURUSATO：熊本市約72,000人分の可能性公表で正式移行、公表下限1→2自治体。 https://www.city.kumamoto.jp/kiji00374124/index.html。GOQ：粧美堂の全社15,009注文・15,424名、下限4→5法人。 https://www.shobido-corp.co.jp/news/pdf/2026/PR_261203.pdf。PLAID：オーケー22,696名確認、公式4分類・間接10主体維持。 https://okcorporation.mom/news/entry-3361.html。
 - ARARA：12/4公式調査結果で対象契約企業369社（旧最大約380社）、区分間重複除外82,035,384メールアドレスの持ち出し確定（旧81,329,467件から705,917増）。旧推計250〜380社を撤回。実名18・間接14主体は維持。 https://www.arara.com/dcms_media/other/arara_20261204.pdf。
 - 正式58／監視12、証拠420行、規模指標200行。新規正式3、監視1、正式移行1、既存4事故更新（移行含む）、既存推計撤回1、集計訂正1事故（ARARA）、オーケー旧暫定値の続報1。提供元新規4資料、利用側10 URL（多摩川初報を別に参照）、影響なし新規0。スカラ11/13第二報の4社・552,179件維持。ヤマダデンキPDF取得不能、全既掲載事故・全候補の網羅照合は未完了。公開ページ実表示未確認。
+
+## 2026-12-08 日次レビュー
+
+- スカラi-entryを別事故として正式追加。ミズノ10自治体、manaable間接2自治体。監視3事故追加。正式59事故・監視15事故。
+- SCALA-IENTRY：12/4侵害・通知、12/6シグマ公表（79,798件の可能性）、12/7ジャックス（最大48,521件持ち出し確認）・損保ジャパン（可能性）。実名3法人、うち確認1。10月i-askと異なるサービス・発生日。提供元包括公表未取得。 https://www.sigma-global.com/jp/news/2026/12/06/012483/ ／ https://www.jaccs.co.jp/information/emerge/page_01228.html ／ https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf?la=ja-JP。
+- 新規監視：ORO-APPLOG（顧客・連携認証情報流出確認、顧客数未確認）、JOSYS-API（連携キー窃取可能性、NTTドコモビジネス注意喚起は自社被害としない）、UNIRITA-DOCS（9/29初報、12/7第六報、三愛オブリ1社の可能性）。 https://www.oro.com/ja/pressrelease/2026/20261207.html ／ https://www.josys.com/jp/news/notice-unauthorized-access-20261204 ／ https://support.ntt.com/josys/information/detail/pid2500002i57/ ／ https://www.unirita.co.jp/news/2026/media_20261207.html ／ https://www.san-ai-obbli.com/cms/data/news/2026/261201.pdf。
+- MIZUNO-BIZMANAGER：韮崎市、沼田市追加、8→10自治体。沼田22件、80施設・約55,000件は維持。 https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/sportsshinkotanto/2/11430.html ／ https://www.city.numata.gunma.jp/shisetsu/1018503/1018504.html。 MANAABLE-TRAINING：宮崎・鳥取・岡山看護協会、岡山県の間接波及を追加（1→2自治体、43団体は維持、鳥取固有影響は調査中）。 https://www.m-kango.or.jp/2026/12/07/21021/ ／ https://tottori-kangokyokai.or.jp/2026/12/03/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2/ ／ https://www.pref.okayama.lg.jp/page/1069436.html。
+- CREANSMAERD-POINTS：日本ガスの現行12/4付資料に3,887アカウント・3,878名を確認し、前回の人数未確認記載を訂正。 https://www.nihongas.co.jp/news/2026/12/post-480.html。
+- 正式59／監視15、証拠431行、規模指標205行。新規正式1、監視3、既存3事故更新（訂正1を含む）、推計変更0。新規事故の提供元収録3資料、利用側新規10 URL（岡山県の共同根拠は1 URL、NTT注意喚起を含む）、独立法人の新規影響なし0。スカラi-ask 11/13第二報4社・552,179件維持。全期間・海外・全既掲載事故の網羅的照合は未完了。公開サイト実表示未確認。
