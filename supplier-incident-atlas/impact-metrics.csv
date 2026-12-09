@@ -204,3 +204,7 @@
 "MIZUNO-BIZMANAGER","沼田市","affected_records","22","records","confirmed_exfiltration","company_subset","mizuno-total","2026-12-03","https://www.city.numata.gunma.jp/shisetsu/1018503/1018504.html","全体約55,000件に加算しない。"
 "CREANSMAERD-POINTS","日本ガスグループ","affected_accounts","3887","accounts","confirmed_exfiltration","company_subset","creans-gas","2026-12-04","https://www.nihongas.co.jp/news/2026/12/post-480.html","3,878名と同じ範囲。合算しない。"
 "CREANSMAERD-POINTS","日本ガスグループ","affected_people","3878","persons","confirmed_exfiltration","company_subset","creans-gas","2026-12-04","https://www.nihongas.co.jp/news/2026/12/post-480.html","メールアドレス重複除外。"
+"DIGITALARTS-CLOUD","徳島県","affected_people","8400","persons","possible_exposure","company_subset","digitalarts-tokushima","2026-12-04","https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/","約8,400名分のメールアドレス、30校。"
+"DIGITALARTS-CLOUD","山口県","affected_people","15000","persons","possible_exposure","company_subset","digitalarts-yamaguchi","2026-12-07","https://www.pref.yamaguchi.lg.jp/press/372657.html","約15,000人分のメールアドレス、68校。"
+"MANAABLE-TRAINING","公益財団法人日本訪問看護財団","affected_people","25165","persons","possible_exposure","company_subset","manaable-jvnf","2026-12-08","https://www.jvnf.or.jp/news/261203-2jvnf-tsuchi/","対象総数。会員13,624、非会員11,541。経由受講者306名を別加算しない。"
+"AFTERSHIP-API","Block, Inc.（Bitkey事業）","email_addresses","8708","records","unauthorized_access_only","company_subset","aftership-bitkey","2026-12-07","https://bitkey.world/blog/aftership-update","アクセスされたメールアドレス。内数2,173/1,108/最大338は合算しない。"

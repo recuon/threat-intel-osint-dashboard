@@ -299,3 +299,12 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - MIZUNO-BIZMANAGER：韮崎市、沼田市追加、8→10自治体。沼田22件、80施設・約55,000件は維持。 https://www.city.nirasaki.lg.jp/soshikiichiran/kyoikuka/sportsshinkotanto/2/11430.html ／ https://www.city.numata.gunma.jp/shisetsu/1018503/1018504.html。 MANAABLE-TRAINING：宮崎・鳥取・岡山看護協会、岡山県の間接波及を追加（1→2自治体、43団体は維持、鳥取固有影響は調査中）。 https://www.m-kango.or.jp/2026/12/07/21021/ ／ https://tottori-kangokyokai.or.jp/2026/12/03/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2/ ／ https://www.pref.okayama.lg.jp/page/1069436.html。
 - CREANSMAERD-POINTS：日本ガスの現行12/4付資料に3,887アカウント・3,878名を確認し、前回の人数未確認記載を訂正。 https://www.nihongas.co.jp/news/2026/12/post-480.html。
 - 正式59／監視15、証拠431行、規模指標205行。新規正式1、監視3、既存3事故更新（訂正1を含む）、推計変更0。新規事故の提供元収録3資料、利用側新規10 URL（岡山県の共同根拠は1 URL、NTT注意喚起を含む）、独立法人の新規影響なし0。スカラi-ask 11/13第二報4社・552,179件維持。全期間・海外・全既掲載事故の網羅的照合は未完了。公開サイト実表示未確認。
+
+## 2026-12-09 日次レビュー
+
+- デジタルアーツを正式追加。スカラi-entryは公式8社の窃取確認、ChatPlusの発生日訂正。正式60事故・監視16事故。
+- DIGITALARTS-CLOUD：10/9検知、10/21初報、12/1調査結果。2025年7月頃の痕跡は侵害開始日としない。山口県68校・約15,000人、徳島県30校・約8,400人のメールアドレス閲覧可能性。2自治体の下限、実際の顧客情報取得は未確認。国民生活センターの痕跡は別管理。 https://pages.daj.jp/webtopics/1367/ ／ https://pages.daj.jp/webtopics/1354/ ／ https://www.pref.tokushima.lg.jp/ippannokata/kyoiku/gakkokyoiku/7318428/ ／ https://www.pref.yamaguchi.lg.jp/press/372657.html ／ https://www.kokusen.go.jp/hello/data/da-20261113.html。
+- SCALA-IENTRY：12/8親会社公式8社のデータ窃取確認、総件数精査中、個別公表3法人を加算しない。i-askと別基盤・異なる侵害方法、関連性は調査中。 https://scalagrp.jp/news/scom-1208 ／ https://www.sigma-global.com/jp/news/2026/12/07/012484/。CHATPLUS：12/8第二報で11/12〜17に訂正、DB・ストレージへのアクセス確認、顧客持ち出しは調査中。 https://www.chatplus.jp/news/news20261208/。JOSYS-API：限定再開、監視維持。 https://www.josys.com/jp/news/news-20261208-service-resumption。
+- MANAABLE-TRAINING：日本訪問看護財団25,165名の可能性、公式43団体と間接2自治体を維持。 https://www.jvnf.or.jp/news/261203-2jvnf-tsuchi/。ARCADIA-RAIDEN：京都市の267件は持ち出し痕跡・漏えい未確認の続報。既存14自治体に未算入。 https://www.city.kyoto.lg.jp/gyozai/page/0000360744.html。
+- AFTERSHIP-API：Bitkey事業で8,708メールアドレスへのアクセス確認、複数利用法人への波及・提供元事故の全容は未確認のため監視。 https://bitkey.world/blog/aftership-update。ユナイテッドアローズの12/7公表は提供元名・複数社への波及不明につき保留。 https://www.united-arrows.co.jp/news/16752/。
+- 正式60／監視16、証拠439行、規模指標209行。新規正式1、監視1、既存5事故更新、期間訂正1、未推計から公式値へ1（推計レンジの修正0）。間接波及変更なし。収録・参照した新規提供元資料5本（DAJ初報・確報、スカラ、ChatPlus、Josys）、利用側7 URL（シグマ、山口、徳島、国民生活センター、訪問看護財団、京都、Bitkey）。独立法人の影響なし確定0、持ち出し未確認続報1（京都）。i-ask公式4社・552,179件維持。全既掲載事故・全候補・全期間の網羅的照合は未完了。公開サイト実表示未確認。
