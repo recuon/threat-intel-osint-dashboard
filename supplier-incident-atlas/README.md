@@ -326,3 +326,14 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - SCALA-IENTRY：カーブスジャパン最大328,453件、東邦大学最大5万件強の可能性を追加。公式8社は維持。https://pdf.irpocket.com/C7085/xoA3/Bj3y/ed3R/cbCd.pdf ／ https://www.toho-u.ac.jp/press/2026_index/20261210-M4.html。
 - 新規監視：GIFTPAD-TRANSIT（姫路市のみ、件数一次確認未了）、SYGNA-GATE（マーキュリーのみ、取引相手の独立法人数未確認）。https://www.city.himeji.lg.jp/shisei/0000034907.html ／ https://ceres-inc.jp/news/detail/20261210-2/。海外の新規候補は掲載条件の確認未了。東武鉄道の一次資料は未取得。全候補・全既掲載事故の網羅的照合は未完了。
 - 正式64／監視18、証拠468行、規模指標226行。新規正式3、監視2、既存続報・証拠更新1、訂正0、既存推計変更0。既存実名公表下限3→5法人（公式8社は維持）、既存間接下限変更なし、新規事故の間接2法人（事故別）。新規収録・参照提供元資料4本、利用側17 URL（セレス共通URLは1本）、独立法人の影響なし新規確認0。公開サイト実表示未確認。
+
+## 2026-12-12 日次レビュー
+
+- くふう住まい（462社）、フライトソリューションズ（不正アクセス2社）、GitHubを正式追加。ZOZO続報、タイミー、滋賀県、Studioの根拠更新。正式67事故・監視19事故。
+- KUFUSUMAI-KURASUMATCH：現・旧利用企業462社の添付ファイル流出。個人情報流出社数ではない。同じ公表単位で2/22、7/12、11/3の取得を管理。コスモスイニシア（2025/5利用終了）の漏えい可能性を収録。 https://kufusumai.co.jp/news/pcle_0p6lfl ／ https://www.cigr.co.jp/app/uploads/sites/6/2026/12/261204_kufusumai_notice.pdf。住友不動産ステップ公式PDFは取得不能につき未算入。
+- FLIGHT-ECRIDER：12/11第三報で不正アクセス2社。漢検の会場情報206,740件、第三報の認証情報6件・注文ユーザー2,180件・注文1,097件を別区分。11月と12月の関連性は調査中のため提供元報告単位の暫定1事故。 https://www.flight.co.jp/news/20261209%EF%BD%B000/?y=2026 ／ https://www.flight.co.jp/news/20261211%EF%BD%B000/?y=2026 ／ https://www.kanken.or.jp/kanken/topics/2026/120415932.html。
+- GITHUB-MAY-INTERNAL：5月事故の12/10調査結果で内部リポジトリに含まれた顧客提供情報の流出と影響Enterprise顧客通知を確認。顧客環境のデータ侵害は確認されず、顧客社数は未公表。 https://blog.github.com/security/update-on-the-may-2026-github-security-incident/。
+- YAMADA-REFORM：日テレポシュレ1主体の1,658件可能性、複数委託元未確認のため監視。 https://shop.ntv.co.jp/topic/20261210.html。
+- FIREWORKS-NOTION：タイミーの第二報、ワーカー5名追加（実名公表下限38→39法人）。KARTE事故とは別。 https://corp.timee.co.jp/news/detail-7553/。MANAABLE-TRAINING：滋賀県看護協会経由の滋賀県、受講者ID約14,000件可能性、間接波及2→3自治体。公式43団体維持。 https://www.pref.shiga.lg.jp/ef00/press-release/35717.html。
+- PLAID：ZOZO約1,518→約1,524万人、追加約6.3万人は会員IDのみ。従業員673人。公式4区分は維持。 https://corp.zozo.com/information/20261209-08200122/。STUDIO：くふう住まい873件可能性、実名公表下限19→20主体。 https://kufusumai.co.jp/news/4kj0ei1fudk。
+- 正式67／監視19、証拠478行、規模指標235行。新規正式3、監視1、既存更新4、既存公表規模更新1、推計修正0。既存公表確認下限2事故、間接波及1自治体。新規独立法人単位の影響なし確認0。全候補・全既掲載事故の網羅的照合は未完了。公開ページ取得不能。
