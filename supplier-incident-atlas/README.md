@@ -337,3 +337,14 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - FIREWORKS-NOTION：タイミーの第二報、ワーカー5名追加（実名公表下限38→39法人）。KARTE事故とは別。 https://corp.timee.co.jp/news/detail-7553/。MANAABLE-TRAINING：滋賀県看護協会経由の滋賀県、受講者ID約14,000件可能性、間接波及2→3自治体。公式43団体維持。 https://www.pref.shiga.lg.jp/ef00/press-release/35717.html。
 - PLAID：ZOZO約1,518→約1,524万人、追加約6.3万人は会員IDのみ。従業員673人。公式4区分は維持。 https://corp.zozo.com/information/20261209-08200122/。STUDIO：くふう住まい873件可能性、実名公表下限19→20主体。 https://kufusumai.co.jp/news/4kj0ei1fudk。
 - 正式67／監視19、証拠478行、規模指標235行。新規正式3、監視1、既存更新4、既存公表規模更新1、推計修正0。既存公表確認下限2事故、間接波及1自治体。新規独立法人単位の影響なし確認0。全候補・全既掲載事故の網羅的照合は未完了。公開ページ取得不能。
+
+## 2026-12-13 日次レビュー
+
+- bravesoft（74社）、teket、コミューン、Gakken IDを正式追加。manaable間接3→7自治体、PLAID間接10→11主体。正式71事故・監視19事故。
+- BRAVESOFT-EVENTOS：12/11提供元報告で会員情報取得74社、約198万件は漏えい可能性。12/12ディズニー3法人の共同公表を個別記録、74社に加算しない。 https://bravesoft.co.jp/news/20261211/ ／ https://www.tokyodisneyresort.jp/attention/20261212/。
+- TEKET-TICKETING：11/8初報、11/19第二報。メール3,092,473件、氏名2,249,280件。直接公表3主体、間接2自治体を別管理。 https://corporate.teket.jp/news/2026-11-incident/02 ／ https://www.nbs.or.jp/publish/news/2026/12/teket.html ／ https://www.metro.tokyo.lg.jp/ja/information/press/2026/12/2026120802 ／ https://www.city.tsukuba.lg.jp/soshikikarasagasu/kensetsububohankotsuanzenka/gyomuannai/1/1/30359.html ／ https://www.city.osaka.lg.jp/hodoshiryo/kodomo/0000693867.html。
+- COMMUNE-COMMUNITY：10/9顧客公表、12/11ユニファ1,449名取得確認、ルクミールーム終了。スズキ、LINEヤフー、森永乳業の可能性と区別。提供元12/9最終報告は本文取得不能のため全体人数を未収録。 https://unifa-e.com/news/info/20261211-info1211 ／ https://communeinc.com/ja/news/2026dec09。
+- GAKKEN-ID：グループ内共通基盤として計上。最大2,625,279件、連携9社（提供元含む）は対象母数であり流出確定社数ではない。GakkenとGakken LEAPの個別公表2法人。社外波及未確認。 https://www.gakken.co.jp/ja/news/20269370289940480.html ／ https://www.gakken.co.jp/ja/news/20269370289940485.html。
+- MANAABLE-TRAINING：43団体維持、非公開APIの説明へ更新、奈良・宮城・兵庫・愛知県を追加。間接3→7自治体。 https://corp.manaable.com/news/2026/news20261202.html ／ https://www.pref.nara.lg.jp/n082/press/p006026.html ／ https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html ／ https://web.pref.hyogo.lg.jp/kf15/press/20261208.html ／ https://www.pref.aichi.jp/press-release/kojinjouhou20261210.html。
+- PLAID：公式754/570/487/409維持。江東区の間接波及10→11主体、楽天証券KARTEの属性・ハッシュ化コード流出。 https://www.city.koto.lg.jp/285000/202611hoikuict.html ／ https://www.rakuten-sec.co.jp/smartphone/info/info20261210-02.html。
+- 新規正式4、監視0、既存更新2、原因説明訂正1（manaable）、推計変更0、証拠504行、規模指標252行。新規間接2自治体（teket）、既存間接計5主体追加（事故別）。独立法人単位の影響なし新規確認0。全候補・全既掲載事故・全期間の網羅的照合は未完了。APEXX航空会社事故は公式本文・同一起点確認未了、東武鉄道・住友不動産ステップの一次資料も未取得。公開ページの実表示は確認不能。
