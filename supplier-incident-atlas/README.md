@@ -348,3 +348,11 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - MANAABLE-TRAINING：43団体維持、非公開APIの説明へ更新、奈良・宮城・兵庫・愛知県を追加。間接3→7自治体。 https://corp.manaable.com/news/2026/news20261202.html ／ https://www.pref.nara.lg.jp/n082/press/p006026.html ／ https://www.pref.miyagi.jp/soshiki/iryoujinzai/press-20261209.html ／ https://web.pref.hyogo.lg.jp/kf15/press/20261208.html ／ https://www.pref.aichi.jp/press-release/kojinjouhou20261210.html。
 - PLAID：公式754/570/487/409維持。江東区の間接波及10→11主体、楽天証券KARTEの属性・ハッシュ化コード流出。 https://www.city.koto.lg.jp/285000/202611hoikuict.html ／ https://www.rakuten-sec.co.jp/smartphone/info/info20261210-02.html。
 - 新規正式4、監視0、既存更新2、原因説明訂正1（manaable）、推計変更0、証拠504行、規模指標252行。新規間接2自治体（teket）、既存間接計5主体追加（事故別）。独立法人単位の影響なし新規確認0。全候補・全既掲載事故・全期間の網羅的照合は未完了。APEXX航空会社事故は公式本文・同一起点確認未了、東武鉄道・住友不動産ステップの一次資料も未取得。公開ページの実表示は確認不能。
+
+## 2026-12-14 日次レビュー
+
+- eventosの顧客・委託経路、teketの兵庫県・指定管理者、talkappiのベネッセハウスを追加。正式71事故・監視19事故。
+- BRAVESOFT-EVENTOS：公式74社・約198万件（可能性）維持。ベネッセ共同運営の登録362,004件（付加情報11,822名は内数）、ダイヤモンド社10,702メールアドレス、ABC ID延べ約93,000人の漏えい公表、三谷産業3,695件・京都マラソン4,457件・TechGALA最大3,823件の可能性を区別。愛知県→インフォバーン→eventosの間接波及1自治体。共同運営者や実行委員会構成員を公式74社に加算しない。https://www.benesse-artsite.jp/news/20261212-3698.html ／ https://www.diamond.co.jp/information/company/mvof9m0000001tq7.html ／ https://abcid.asahi.co.jp/abctvfan/ ／ https://www.asahi.co.jp/webnews/pages/abc_64110.html ／ https://www.mitani.co.jp/news/261212 ／ https://www.city.kyoto.lg.jp/bunshi/page/0000360969.html ／ https://www.pref.aichi.jp/press-release/techgala2026-beyond-1211.html。
+- TEKET-TICKETING：兵庫県公式本文の12/9発表を追加。指定管理者の兵庫県芸術文化協会を直接公表下限3→4主体、兵庫県を間接2→3自治体へ。630件は同一集合。https://web.pref.hyogo.lg.jp/kk18/20261216teket.html。
+- ACTIVALUES-TALKAPPI：ベネッセハウス12/8公表・12/11更新。公式210社629施設維持。eventosと別事故。https://www.benesse-artsite.jp/news/20261208-3694.html。
+- 新規正式0、監視0、既存証拠更新3、訂正0、推計変更0。証拠515行、規模指標260行。新規収録サプライヤー側資料0、被害側9 URL（証拠8、規模指標の自社報道1）、独立法人単位の影響なし確認0。スカラi-askの11/13第二報4社・552,179件を再確認。国内外の横断検索は実施したが全90事故・全期間の網羅確認は未完了。APEXXは直接公式本文未取得、コミューン最終報告は本文取得不能、東武鉄道・住友不動産ステップ・ABC共同公表PDFも未取得。公開ページ・公開CSVの取得は未確認。
