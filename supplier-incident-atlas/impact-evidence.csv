@@ -514,3 +514,8 @@
 "TEKET-TICKETING","公益財団法人兵庫県芸術文化協会","direct_customer","confirmed_exfiltration","1","法人","2026-12-09","https://web.pref.hyogo.lg.jp/kk18/20261216teket.html","県立芸術文化センター指定管理者。申込情報630件。兵庫県公式本文の記者発表日12/9を採用（URL日付とは異なる）。"
 "TEKET-TICKETING","兵庫県","downstream_public_body","confirmed_exfiltration","1","自治体","2026-12-09","https://web.pref.hyogo.lg.jp/kk18/20261216teket.html","指定管理者の利用による間接波及。630件は同一集合。"
 "ACTIVALUES-TALKAPPI","ベネッセハウス","service_user","possible_exposure","1","施設","2026-12-08","https://www.benesse-artsite.jp/news/20261208-3694.html","食事・スパ予約等のフォーム。12/11更新で修正・再開。件数未公表。eventosのチケット事故とは別。"
+"ADWAYS-APPDRIVER","KLab株式会社","direct_customer","confirmed_exfiltration","1","法人","2026-12-10","https://www.klab.com/jp/press/info/2026/1210/appdriver.html","BLEACH Brave Soulsの広告利用記録249名分。10/24・28取得。アカウント・ゲームデータ・課金情報は対象外。"
+"ADWAYS-APPDRIVER","株式会社コアミックス","direct_customer","confirmed_exfiltration","1","法人","2026-12-10","https://comic-zenon.com/article/entry/2026/12/10/173623","ゼノンプラスのユーザーID等12名分。10/24・28取得。自社アプリ本体への侵入は確認されず。"
+"BRAVESOFT-EVENTOS","東京都","service_user","confirmed_exfiltration","1","自治体","2026-12-14","https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121416","SusHi Tech Tokyo 2026参加登録情報36,672件。委託階層は原文から確定できないため間接下限に算入しない。"
+"BRAVESOFT-EVENTOS","北海道マラソン組織委員会","service_user","confirmed_exfiltration","1","団体","2026-12-14","https://hokkaido-marathon.com/info/13943/","12/9漏えい確認。約4万人はアプリ登録者総数で実流出件数は精査中。構成組織を個別加算しない。"
+"ACTIVALUES-TALKAPPI","万葉倶楽部株式会社","direct_customer","possible_exposure","1","法人","2026-12-14","https://manyo.co.jp/oshirase-20261214/","4施設合計最大3,132件。第三者の実閲覧・取得は調査中。4施設を4法人に換算しない。"
