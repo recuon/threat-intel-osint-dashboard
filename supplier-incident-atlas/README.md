@@ -365,3 +365,13 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - LIVERO-SHATAKU：8/13取得、12/9判明、12/14公表。4,558名（メールアドレス4,365名は内数）、取引先の実名・社数未確認につき監視。 https://tdnet-pdf.kabutan.jp/20261214/140120261214596253.pdf。PFN-DEVELOPER：12/11初報、12/14第二報。顧客情報を含むコード・ファイルの漏えいまたは可能性、PFCP・プリロカへの侵入確認。複数独立顧客の被害未確認につき監視。 https://www.preferred.jp/ja/news/pr20261214。
 - BRAVESOFT-EVENTOS：東京都36,672件、北海道マラソン組織委員会の漏えい確認（約4万人は登録者総数、実流出件数未確定）。74社・約198万件維持、間接下限維持。 https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121416 ／ https://hokkaido-marathon.com/info/13943/。ACTIVALUES-TALKAPPI：万葉倶楽部4施設最大3,132件の可能性、210社629施設維持。 https://manyo.co.jp/oshirase-20261214/。
 - 新規正式1、監視2、既存証拠更新2、訂正0、推計変更0。証拠520行、規模指標266行。新規収録提供元資料2本、利用側5 URL、独立法人単位の新規影響なし0。既存の公表確認下限・間接波及下限は変更なし。i-ask第二報4社・552,179件維持。デンサンの提供元原文取得不能、APEXXの複数顧客一次原文未確認。全期間・海外・全既掲載事故の網羅的照合は未完了。公開ページ・公開CSVは取得不能。
+
+## 2026-12-16 日次レビュー
+
+- Care-wingを正式追加、ベアーズを正式移行。Cuenoteの漏えい件数を27,224,015件へ訂正。ChatPlus・eventos・manaableの証拠を拡充。正式74事故・監視20事故。
+- LOGIC-CAREWING：11/30初報、12/2漏えい公表。直接利用4法人（確認・可能性混在）、小金井市の間接波及1自治体。全体法人数・人数は未確認。 https://logic-is.co.jp/news/detail/441/ ／ https://www.kyoto-fukushi.org/news/20414/ ／ https://www.setagayaj.or.jp/news/1964/ ／ https://e-kaigo.net/news/news4/20261215-4897/ ／ https://www.city.koganei.lg.jp/kosodatekyoiku/shisetsu/kodomokateisiensenta/20261214kaiwai-rouei.html。
+- BEARS-CORE：渋谷区54名の漏えい確認、中央区14件は可能性。2自治体の公表下限として正式移行。 https://www.city.shibuya.tokyo.jp/kusei/hodo/hodo-2026/hodo_20261215.html。
+- CUENOTE：第四報で47,864,147→27,224,015件（20,640,132件減）。42追加通知社・49専用システムは別指標で維持。BASE190件は閲覧可能状態。旧値は履歴に保持、現行規模指標を置換。 https://www.ymir.co.jp/info/ymir-information20261215.html。
+- CHATPLUS：三菱自動車ファイナンス最大27,082件（可能性）、公表下限4→5法人。親会社のWeb・システムに影響未確認（限定的公表）。 https://www.mmc-dia-finance.com/news/pdf/news_261215.pdf ／ https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261215/index.html。
+- BRAVESOFT-EVENTOS：OBC最大10,515件の可能性。74社は維持。 https://corp.obc.co.jp/news/info261215。MANAABLE-TRAINING：山形県延べ3,633人の可能性、間接7→8自治体。43団体は維持。 https://www400.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangosyokukensyusystem-fuseiaccess.html。
+- 新規正式1、監視→正式1、新規監視0、既存事故更新5（うち訂正1）、推計変更0。証拠532行、規模指標270行。新規確認の提供元公表3本（ロジック初報・漏えい報告、ユミルリンク第四報）、被害側9 URL。独立法人全体の影響なし確定0、限定的な非影響公表1。全期間・全事故の網羅的照合は未完了。デンサン、APEXX、AppDriver提供元詳細は一次原文未確認のため追加保留。i-ask第二報4社・552,179件を再確認。公開ページの取得は未確認。
