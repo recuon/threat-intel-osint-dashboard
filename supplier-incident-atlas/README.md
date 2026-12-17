@@ -375,3 +375,13 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 - CHATPLUS：三菱自動車ファイナンス最大27,082件（可能性）、公表下限4→5法人。親会社のWeb・システムに影響未確認（限定的公表）。 https://www.mmc-dia-finance.com/news/pdf/news_261215.pdf ／ https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261215/index.html。
 - BRAVESOFT-EVENTOS：OBC最大10,515件の可能性。74社は維持。 https://corp.obc.co.jp/news/info261215。MANAABLE-TRAINING：山形県延べ3,633人の可能性、間接7→8自治体。43団体は維持。 https://www400.pref.yamagata.jp/090013/kenfuku/iryo/ishikangoshi/kangosyokukensyusystem-fuseiaccess.html。
 - 新規正式1、監視→正式1、新規監視0、既存事故更新5（うち訂正1）、推計変更0。証拠532行、規模指標270行。新規確認の提供元公表3本（ロジック初報・漏えい報告、ユミルリンク第四報）、被害側9 URL。独立法人全体の影響なし確定0、限定的な非影響公表1。全期間・全事故の網羅的照合は未完了。デンサン、APEXX、AppDriver提供元詳細は一次原文未確認のため追加保留。i-ask第二報4社・552,179件を再確認。公開ページの取得は未確認。
+
+## 2026-12-17 日次レビュー
+
+- Miletos・Pokepayを正式追加、CTC StageCrewを監視追加。Care-wingの実名公表下限7法人、talkappiの花巻温泉3,891件を追加。 正式76事故・監視21事故。
+- MILETOS-SAPPHIRE：同一グループの別法人3社で登録情報取得確認。親会社を加えない。提供元サイトの初報掲載日は12/13、第二報12/16（本文取得未了）。根拠は被害側共同公表。 https://www.sawaigroup.holdings/release/detail/pr_151120 ／ https://miletos.tech/news/0088。
+- CTC-STAGECREW：認証情報漏えい確認、顧客の別システムへの不正アクセス試行確認。複数顧客の被害確定未了のためmonitor。 https://www.ctc-g.co.jp/news/release/20261216-02206.html。
+- POCKETCHANGE-POKEPAY：11/14初報 https://pokepay.jp/ja/entries/142、11/19報告 https://about.pocket-change.jp/news/2026-unauthorized-access-notice。北区の801加盟店舗の漏えい可能性 https://www.city.kita.lg.jp/city-information/pr/1011994/1026930/1027065.html を根拠に施設への間接波及として正式計上。最大820加盟店情報件数と合算・法人換算不可。10/26の別環境の侵害は本行の範囲外。めぶくPayの7社閲覧は提供元名が未公表のため同一事故への紐付け保留。
+- LOGIC-CAREWING：直接実名4→7法人（確認・対象5、可能性2）、間接1自治体維持。 https://www.kyoto.coop/topics/2026/12/care-wing.html ／ https://www.asahikawa-shakyo.or.jp/wp-content/uploads/2026/12/91f1ca1341f45258c9c6873b51d7d526.pdf ／ https://www.fb-kaigo.co.jp/news/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%8Ccare-wing%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E4%BC%B4%E3%81%86/。
+- ACTIVALUES-TALKAPPI：花巻温泉第二報3,891件の可能性。 https://www.hanamakionsen.co.jp/news/852/。公式210社629施設は維持。
+- 新規正式2、監視1、既存証拠更新2、訂正0、推計変更0。証拠543行、規模指標274行。新規収録提供元資料2本（CTC、ポケットチェンジ）、被害側6 URL（サワイ、北区、花巻温泉、京都生協、旭川社協、エフビー）。独立法人全体の影響なし確定0。i-ask第2報再確認。全事故・全期間の網羅的照合は未完了。GMOレンタルサーバーは顧客データ影響未確定、APEXX・デンサン・AppDriver詳細は一次原文確認未了。公開ページ・CSV取得は未確認。
