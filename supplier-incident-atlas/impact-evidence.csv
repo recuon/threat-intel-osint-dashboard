@@ -573,3 +573,8 @@
 "FIREWORKS-NOTION","オプロの対象企業（集約値）","indirect_customer","possible_exposure","126","社","2026-12-17","https://corp.opro.net/news/2026/12/cloud-service-notice-2.html","匿名集約値。Bloom61社との重複不明のため既存間接下限に加算せず別管理。"
 "ARARA","NTTタウンページ株式会社","indirect_customer","confirmed_exfiltration","1","法人","2026-11-05","https://www.ntt-tp.co.jp/news/other-news/notice261104.html","委託先がrepica利用。142,126件。"
 "ARARA","NTTタウンページ株式会社","indirect_customer","confirmed_exfiltration","1","法人","2026-12-17","https://www.ntt-tp.co.jp/news/other-news/notice261217.html","続報：旧環境の利用終了・新サービスへ移行。同一法人を重複加算しない。"
+"BLASTMAIL","株式会社デイトナ","direct_customer","confirmed_exfiltration","1","法人","2026-11-20","https://www.daytona.co.jp/news/detail/661/","自社契約者情報の持ち出し確認。取引先等の登録顧客情報の漏えいは確認されず。配信先等の流出確認下限に加算しない。"
+"BLASTMAIL","セイジツヤ","direct_customer","confirmed_exfiltration","1","法人","2026-11-11","https://www.seijitsuya.co.jp/news261022.html","自社契約者情報の漏えい確認。読者情報・配信履歴等の漏えい未確認。配信先等の流出確認下限に加算しない。"
+"BLASTMAIL","伊藤忠アーバンコミュニティ株式会社","direct_customer","no_confirmed_impact","1","法人","2026-11-20","https://www.itc-uc.co.jp/news/detail/20261120_000571.html","配信先リスト等に限り漏えい未確認。法人全体の非影響を断定しない。"
+"BLASTMAIL","株式会社ビービーシステム","direct_customer","no_confirmed_impact","1","法人","2026-11-11","https://www.bbsystem.co.jp/news/7301/","自社管理情報について漏えい未確認。契約者情報を含む法人全体の非影響は未確定。"
+"BLASTMAIL","株式会社セルズ","direct_customer","no_confirmed_impact","1","法人","2026-11-12","https://www.cells.co.jp/news/115953","登録顧客情報に限り漏えい未確認。法人全体の非影響を断定しない。"

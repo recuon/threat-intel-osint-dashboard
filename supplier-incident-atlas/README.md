@@ -388,10 +388,12 @@ CSVの空欄は**未確認**の意味。推定区間が確定値であるよう�
 
 ## 2026-12-18 日次レビュー
 
-- NHNテコラス・SBIネオバンキング・カルティブを正式追加、Redis・M-Talkを監視追加。既存3事故の証拠を更新。 正式79事故・監視23事故。
+- NHNテコラス・SBIネオバンキング・カルティブを正式追加、Redis・M-Talkを監視追加。既存4事故を更新。 正式79事故・監視23事故。
 - NHN-TECHORUS-DC：12/6起点、12/7検知・初報、12/16 MMDS第4報。34社のリレーサーバー侵害、一部持ち出し確認。Cygamesのホスティング側を同一管理基盤事故とし別ID化しない。LivePocket・E-Grant・ファイターズ・日本文化科学社、彦根市・ニッスイを証拠登録。 https://nhn-techorus-support.zendesk.com/hc/ja/articles/65139309710105 ／ https://nhn-techorus.com/support/detail/QsLiJWT9。
 - SBI-NEOBANK-APP：12/16検知、12/17公表。実名5行（宮崎・愛媛確認、山口・もみじ・北九州可能性）。13提供先、8修正適用済みは別母数。トークン悪用確認、資金流出未確認。 https://www.sbineobanking.co.jp/news/20261217。
 - CULTIVE-RIVER：第4報1,473組織（292公開情報のみ、23非公開業務情報、1,158担当者個人情報）。国12機関含む。第3報自治体74職員情報、42非公開業務情報、215公開情報、1,457未確認。個人2,919確認・2可能性。契約顧客数ではない。 https://cultive.co.jp/archives/13006 ／ https://cultive.co.jp/archives/12937。
 - REDIS-DEV-DEC：26DB・8.4MB取得、独立顧客法人数未確認。 https://redis.io/blog/security-incident-redis-development-systems-122026/。 ALPHACOM-MTALK：東京電力PG約240件可能性、複数利用先未確認。 https://www.tepco.co.jp/pg/company/press-information/press/2026/pdf/26x6101.pdf。
 - CREANSMAERD-POINTS：アットホーム93,093メールアドレス、暫定同一事故、実名公表3→4主体。 https://www.athome.co.jp/corporate/news/topics/oshirase2-202612/。 FIREWORKS-NOTION：オプロ・エフアンドエム追加、39→41法人。オプロ126社は匿名集約値でBloom61社に加算しない。 https://corp.opro.net/news/2026/12/cloud-service-notice-2.html ／ https://www.fmltd.co.jp/news/%E5%A4%96%E9%83%A8%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%EF%BC%88notion%EF%BC%89%E3%81%AE%E5%A7%94%E8%A8%97%E5%85%88%EF%BC%88fireworks%EF%BC%89%E3%81%B8%E3%81%AE-2。 ARARA：NTTタウンページ14→15間接主体、142,126件・12/17移行。 https://www.ntt-tp.co.jp/news/other-news/notice261104.html ／ https://www.ntt-tp.co.jp/news/other-news/notice261217.html。
-- 新規正式3、監視2、既存事故更新3、訂正0、推計変更0。証拠574行、規模指標281行。独立法人全体の新規影響なし確定0。i-ask第2報再確認。全期間・全事故の網羅的照合未完了。東武等の一次原文、APEXX・デンサン・AppDriver詳細は未確認。公開ページ実表示は未確認。
+- 新規正式3、監視2、既存事故更新4、訂正0、推計変更0。証拠579行、規模指標281行。独立法人全体の新規影響なし確定0。i-ask第2報再確認。全期間・全事故の網羅的照合未完了。東武等の一次原文、APEXX・デンサン・AppDriver詳細は未確認。公開ページ実表示は未確認。
+
+- 追加照合 BLASTMAIL：12/17ラクスが最終報告書公開を公表。 https://www.rakus.co.jp/news/2026/1217-2.html ／ https://blastmail.jp/pdf/blastmail_report_final_20261217.pdf （PDF本文取得不能）。既存421契約・33,382契約関連レコードおよび試算を維持し、契約者情報のみ流出確認2法人・顧客情報等の限定範囲の漏えい未確認3法人を証拠台帳に追加。法人全体の影響なし確定は0のまま。旧9事故の登録出典を再取得（BLASTMAIL旧PDF取得不能）。今回の新規収録・参照の提供元公表7 URL（NHN2、SBI1、カルティブ2、Redis1、ラクス1）。
